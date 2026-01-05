@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fusion 360 Interactive Guide</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-total-modules="6">
+  
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"><span>F</span></div>
+      <div>
+        <h1>Fusion 360 Interactive Guide</h1>
+        <small>KS4 Product Design • General CAD</small>
+      </div>
+    </div>
+    <nav class="navlinks" aria-label="Top navigation">
+      <a class="chip active" data-nav href="index.html">Home</a>
+      <a class="chip" data-nav href="modules/getting-started.html">Modules</a>
+      <a class="chip" data-nav href="glossary.html">Glossary</a>
+      <a class="chip" data-nav href="modules/projects.html">Mini Projects</a>
+    </nav>
+  </div>
+</div>
+
+  <div class="container">
+    <div class="hero">
+      <h2>Learn Fusion 360 by doing</h2>
+      <p>
+        This guide is built for <strong>KS4 Product Design</strong> and general CAD skills:
+        sketch properly, create clean 3D features, modify like a designer, assemble parts, and export for manufacture.
+      </p>
+      <div class="btnrow">
+        <a class="btn primary" href="modules/getting-started.html">Start at Module 1</a>
+        <a class="btn" href="modules/projects.html">Jump to Mini Projects</a>
+        <a class="btn" href="glossary.html">Search the Glossary</a>
+        <a class="btn" id="continueBtn" href="#" style="display:none;">Continue where I left off</a>
+      </div>
+      <div style="margin-top:16px;" class="kpi">
+        <div class="tile">
+          <div class="big"><span id="kpiDone">0</span> / <span id="kpiTotal">6</span></div>
+          <div class="small">Modules completed</div>
+          <div class="progressbar" aria-label="Course progress">
+            <div id="progressBarFill"></div>
+          </div>
+        </div>
+        <div class="tile">
+          <div class="big" id="kpiPct">0%</div>
+          <div class="small">Overall progress</div>
+          <div style="margin-top:10px; color:var(--muted); line-height:1.5;">
+            Your progress saves automatically on this device. If you're using school PCs, expect it to reset between sessions.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="height:14px;"></div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="inner">
+          <h2>What you’ll be able to do</h2>
+          <p>By the end, you should be comfortable producing a clean model from a sketch, changing it without breaking it, and exporting for real-world making.</p>
+          <ul style="color:var(--muted); line-height:1.7; margin-top:12px;">
+            <li>Use sketches with constraints and dimensions (so designs are editable).</li>
+            <li>Create 3D features: extrude, revolve, sweep and loft.</li>
+            <li>Improve designs with fillets, chamfers and shell.</li>
+            <li>Build simple assemblies using components and joints.</li>
+            <li>Export STL (3D print) and DXF (laser/CNC) appropriately.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="inner">
+          <h2>How to use this site</h2>
+          <p>Each module has a checklist + a quick quiz. Tick off the steps as you go.</p>
+          <div class="notice">
+            <strong>Teacher-ready:</strong> swap the mock interface image for your own screenshots later. The hotspot system is already built.
+          </div>
+          <div class="btnrow" style="margin-top:12px;">
+            <a class="btn primary" href="modules/getting-started.html">Go to Module 1</a>
+            <a class="btn" href="glossary.html">Glossary</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+<div class="footer">
+  <hr class="sep">
+  <div>
+    Built for GitHub Pages • Progress saves in your browser (localStorage) • <span style="font-family:var(--mono)">v1</span>
+  </div>
+  <div style="margin-top:6px;">
+    Tip: If you want to reset everything, open DevTools → Application → Local Storage → delete <span style="font-family:var(--mono)">f360_guide_v1</span>.
+  </div>
+  <div style="margin-top:10px;">© 2026 — Your class / department</div>
+</div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

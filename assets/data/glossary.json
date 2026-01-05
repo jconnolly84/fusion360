@@ -1,0 +1,92 @@
+[
+  {
+    "term": "Sketch",
+    "category": "Core",
+    "definition": "A 2D drawing that defines the profile of a 3D feature. Good sketches are fully constrained.",
+    "link": "modules/sketching.html"
+  },
+  {
+    "term": "Constraint",
+    "category": "Sketching",
+    "definition": "A rule that locks geometry (e.g., horizontal, vertical, tangent). Helps stop sketches ‘wiggling’.",
+    "link": "modules/sketching.html"
+  },
+  {
+    "term": "Dimension",
+    "category": "Sketching",
+    "definition": "A measurement you apply to control size/position. In CAD, dimensions drive the model.",
+    "link": "modules/sketching.html"
+  },
+  {
+    "term": "Fully constrained",
+    "category": "Sketching",
+    "definition": "No degrees of freedom left. Geometry is fixed by constraints and dimensions (best practice).",
+    "link": "modules/sketching.html"
+  },
+  {
+    "term": "Timeline",
+    "category": "Core",
+    "definition": "A history of features (extrude, fillet, shell). Editing earlier steps updates later ones.",
+    "link": "modules/getting-started.html"
+  },
+  {
+    "term": "Body",
+    "category": "Core",
+    "definition": "A solid/surface piece of geometry. Bodies are best for simple single-part models.",
+    "link": "modules/assemble.html"
+  },
+  {
+    "term": "Component",
+    "category": "Assemblies",
+    "definition": "A container for bodies and sketches that can move relative to other components. Use components for assemblies.",
+    "link": "modules/assemble.html"
+  },
+  {
+    "term": "Extrude",
+    "category": "Create 3D",
+    "definition": "Turns a sketch profile into a 3D feature by pushing/pulling it.",
+    "link": "modules/create-3d.html"
+  },
+  {
+    "term": "Revolve",
+    "category": "Create 3D",
+    "definition": "Spins a sketch profile around an axis to create a 3D shape (good for bottles, knobs).",
+    "link": "modules/create-3d.html"
+  },
+  {
+    "term": "Fillet",
+    "category": "Modify",
+    "definition": "Rounds an edge. Makes parts stronger, safer, and more realistic.",
+    "link": "modules/modify.html"
+  },
+  {
+    "term": "Chamfer",
+    "category": "Modify",
+    "definition": "Bevels an edge (angled cut). Useful for deburring and guiding inserts.",
+    "link": "modules/modify.html"
+  },
+  {
+    "term": "Shell",
+    "category": "Modify",
+    "definition": "Hollows out a solid to a set wall thickness. Great for casings.",
+    "link": "modules/modify.html"
+  },
+  {
+    "term": "Joint",
+    "category": "Assemblies",
+    "definition": "A relationship that controls how components move (revolute, slider, rigid, etc.).",
+    "link": "modules/assemble.html"
+  },
+  {
+    "term": "STL",
+    "category": "Export",
+    "definition": "A mesh format commonly used for 3D printing. It approximates curves using triangles.",
+    "link": "modules/export.html"
+  },
+  {
+    "term": "DXF",
+    "category": "Export",
+    "definition": "A vector format often used for laser cutting / CNC. Good for 2D profiles.",
+    "link": "modules/export.html"
+  }
+]

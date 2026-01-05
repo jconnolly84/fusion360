@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Module 5: Assemble and test movement • Fusion 360 Interactive Guide</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"><span>F</span></div>
+      <div>
+        <h1>Fusion 360 Interactive Guide</h1>
+        <small>KS4 Product Design • General CAD</small>
+      </div>
+    </div>
+    <nav class="navlinks" aria-label="Top navigation">
+      <a class="chip" data-nav href="index.html">Home</a>
+      <a class="chip" data-nav href="modules/getting-started.html">Modules</a>
+      <a class="chip" data-nav href="glossary.html">Glossary</a>
+      <a class="chip" data-nav href="modules/projects.html">Mini Projects</a>
+    </nav>
+  </div>
+</div>
+
+  <div class="container">
+    <div class="grid">
+      <main class="section" data-module-id="m5_assemble">
+        <div class="inner">
+          <h2>Module 5: Assemble and test movement</h2>
+          <div class="meta">Components, joints, and checking motion • Status: <span class="pill" data-module-pill>In progress</span></div>
+
+          
+
+          <div class="steps">
+            
+<div class="step">
+  <header>
+    <div class="check">
+      <input type="checkbox" data-check="components" aria-label="Mark step complete">
+      <div>
+        <h4>Choose components when parts move</h4>
+        <p>If a design has multiple moving parts, use components rather than just bodies.</p>
+        <p><strong>Try it now:</strong> Create 2 components: <kbd>Base</kbd> and <kbd>Arm</kbd>.</p>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div class="step">
+  <header>
+    <div class="check">
+      <input type="checkbox" data-check="ground" aria-label="Mark step complete">
+      <div>
+        <h4>Ground your base component</h4>
+        <p>Grounding stops everything floating around the origin.</p>
+        <p><strong>Try it now:</strong> Ground the <kbd>Base</kbd> component.</p>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div class="step">
+  <header>
+    <div class="check">
+      <input type="checkbox" data-check="joints" aria-label="Mark step complete">
+      <div>
+        <h4>Use joints to define motion</h4>
+        <p>Joints define how parts can move (hinge, slider, rigid).</p>
+        <p><strong>Try it now:</strong> Add a revolute joint between Base and Arm.</p>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div class="step">
+  <header>
+    <div class="check">
+      <input type="checkbox" data-check="as_built" aria-label="Mark step complete">
+      <div>
+        <h4>Use as-built joints when already positioned</h4>
+        <p>If parts are already in the right place, as-built can be quicker.</p>
+        <p><strong>Try it now:</strong> Create an as-built joint and test movement.</p>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div class="step">
+  <header>
+    <div class="check">
+      <input type="checkbox" data-check="interference" aria-label="Mark step complete">
+      <div>
+        <h4>Check for clashes/interference</h4>
+        <p>Moving parts should not collide (unless intended).</p>
+        <p><strong>Try it now:</strong> Move the joint through its range and check for collisions.</p>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div class="step">
+  <header>
+    <div class="check">
+      <input type="checkbox" data-check="naming" aria-label="Mark step complete">
+      <div>
+        <h4>Name components and joints properly</h4>
+        <p>Good names make marking and iteration easier.</p>
+        <p><strong>Try it now:</strong> Rename the joint to <kbd>Hinge_Joint</kbd>.</p>
+      </div>
+    </div>
+  </header>
+</div>
+
+          </div>
+
+          <div class="btnrow" style="margin-top:14px;">
+            <button class="btn primary" type="button" data-mark-complete>Mark module complete</button>
+            <button class="btn" type="button" data-reset-module>Reset this module</button>
+            <a class="btn" href="../glossary.html">Open glossary</a>
+          </div>
+
+          <div class="notice" id="completeNotice" style="display:none;">
+            Nice — module marked as completed. Go to the next module from the left-hand menu.
+          </div>
+
+          
+<div class="quiz">
+  <h3>Quick check</h3>
+  <div data-quiz='[{"text": "When should you use components instead of bodies?", "choices": ["When the design has multiple parts that might move/assemble", "Only when exporting STL", "Never"], "answer": 0, "explain": "Components support assemblies and motion."}, {"text": "Grounding a component means\u2026", "choices": ["It becomes invisible", "It is fixed in space", "It is exported automatically"], "answer": 1, "explain": "Grounded = fixed (a stable reference)."}, {"text": "A revolute joint is like\u2026", "choices": ["A hinge", "A slider", "A weld"], "answer": 0, "explain": "Revolute = rotation about one axis (hinge)."}]'></div>
+  <div style="color:var(--muted); font-size:12px; margin-top:8px;">
+    Tip: If you get all questions correct, the module auto-marks as completed.
+  </div>
+</div>
+
+        </div>
+      </main>
+      
+<aside class="sidebar" aria-label="Module navigation">
+  <div class="inner">
+    <h3>Modules</h3>
+    <a class="sideitem" href="getting-started.html" data-nav><span>1. Getting Started</span><span class="pill">6 steps</span></a><a class="sideitem" href="sketching.html" data-nav><span>2. Sketching</span><span class="pill">7 steps</span></a><a class="sideitem" href="create-3d.html" data-nav><span>3. Create 3D</span><span class="pill">7 steps</span></a><a class="sideitem" href="modify.html" data-nav><span>4. Modify</span><span class="pill">6 steps</span></a><a class="sideitem active" href="assemble.html" data-nav><span>5. Assemble</span><span class="pill">6 steps</span></a><a class="sideitem" href="export.html" data-nav><span>6. Drawings & Export</span><span class="pill">6 steps</span></a><a class="sideitem" href="projects.html" data-nav><span>Mini Projects</span><span class="pill">3 builds</span></a>
+    <div style="margin-top:12px; color:var(--muted); font-size:12px; line-height:1.5;">
+      <strong>Teacher note:</strong> This is designed for KS4 Product Design + general CAD.
+      Add screenshots/videos later if you want — the interactive bits are already wired up.
+    </div>
+  </div>
+</aside>
+
+    </div>
+  </div>
+  
+<div class="footer">
+  <hr class="sep">
+  <div>
+    Built for GitHub Pages • Progress saves in your browser (localStorage) • <span style="font-family:var(--mono)">v1</span>
+  </div>
+  <div style="margin-top:6px;">
+    Tip: If you want to reset everything, open DevTools → Application → Local Storage → delete <span style="font-family:var(--mono)">f360_guide_v1</span>.
+  </div>
+  <div style="margin-top:10px;">© 2026 — Your class / department</div>
+</div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>
